@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>医療費集計フォームの使い方｜パソコンなし、スマホで作るには ｜ かぷっと医療費</title>
+<meta name="description" content="国税庁の医療費集計フォーム（Excel）の書き方と読み込み手順をまとめました。マイナポータル連携で入らない医療費（自費診療・市販薬・交通費）の足し方や、パソコンなしでフォームを作る方法も解説します。">
+<link rel="canonical" href="https://kaputto-iryohi.github.io/column/shukei-form.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="かぷっと医療費">
+<meta property="og:title" content="医療費集計フォームの使い方｜パソコンなし、スマホで作るには">
+<meta property="og:description" content="国税庁の医療費集計フォーム（Excel）の書き方と読み込み手順をまとめました。マイナポータル連携で入らない医療費（自費診療・市販薬・交通費）の足し方や、パソコンなしでフォームを作る方法も解説します。">
+<meta property="og:url" content="https://kaputto-iryohi.github.io/column/shukei-form.html">
+<meta property="og:image" content="https://kaputto-iryohi.github.io/og-form.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6835277526">
+<link rel="icon" href="../favicon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "医療費集計フォームの使い方｜パソコンなし、スマホで作るには",
+  "description": "国税庁の医療費集計フォーム（Excel）の書き方と読み込み手順をまとめました。マイナポータル連携で入らない医療費（自費診療・市販薬・交通費）の足し方や、パソコンなしでフォームを作る方法も解説します。",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "inLanguage": "ja",
+  "image": "https://kaputto-iryohi.github.io/og-form.jpg",
+  "mainEntityOfPage": "https://kaputto-iryohi.github.io/column/shukei-form.html",
+  "author": {
+   "@type": "Organization",
+   "name": "かぷっと医療費",
+   "url": "https://kaputto-iryohi.github.io/",
+   "logo": "https://kaputto-iryohi.github.io/icon.png"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "かぷっと医療費",
+   "url": "https://kaputto-iryohi.github.io/",
+   "logo": "https://kaputto-iryohi.github.io/icon.png"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "かぷっと医療費",
+    "item": "https://kaputto-iryohi.github.io/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "コラム",
+    "item": "https://kaputto-iryohi.github.io/column/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "医療費集計フォームの使い方",
+    "item": "https://kaputto-iryohi.github.io/column/shukei-form.html"
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../icon.png" width="256" height="256" alt="">かぷっと医療費</a>
+    <nav><a href="../">トップ</a><a href="../support.html">サポート</a><a href="./">コラム</a></nav>
+  </div>
+</header>
+
+<main class="doc article">
+  <nav class="crumb" aria-label="現在の場所"><a href="../">トップ</a> › <a href="./">コラム</a></nav>
+  <h1>医療費集計フォームの使い方｜パソコンなし、スマホで作るには</h1>
+  <p class="date">更新日：<time datetime="2026-12-11">2026年12月11日</time></p>
+  <p>確定申告の医療費控除は、マイナポータル連携でぐっとらくになりました。でも、自動で入るのは原則、健康保険を使った分だけ。自費の治療や市販薬、通院の交通費は、自分で足す必要があります。</p>
+  <p>件数が多いときに便利なのが、国税庁の「医療費集計フォーム」です。ただし、これはエクセルのファイル。パソコンがない人には、作るのがなかなか大変です。この記事では、フォームの書き方と、スマホだけで用意する方法をまとめます。</p>
+  <div class="points">
+    <b>この記事のポイント</b>
+    <ul>
+      <li>マイナポータル連携で入るのは、原則<b>保険診療分だけ</b></li>
+      <li>自費・市販薬・交通費は<b>自分で足す</b></li>
+      <li>フォームの編集はパソコンが前提。<b>アプリならiPhoneだけで作れる</b></li>
+      <li>セルフメディケーション税制は、<b>マイナポータル連携もフォームも使えない</b></li>
+    </ul>
+  </div>
+
+  <h2>マイナポータル連携で入るもの、入らないもの</h2>
+  <div class="table"><table>
+    <tr><th>医療費</th><th>自動で入る？</th></tr>
+    <tr><td>健康保険を使った診察・歯の治療・処方薬</td><td>○ 入る</td></tr>
+    <tr><td>自費の治療（保険のきかない歯科治療など）</td><td>× 自分で足す</td></tr>
+    <tr><td>ドラッグストアで買った、治療のための市販薬</td><td>× 自分で足す</td></tr>
+    <tr><td>通院の電車・バス代</td><td>× 自分で足す</td></tr>
+    <tr><td>はり・きゅう、整骨院・接骨院など</td><td>△ 保険を使っても、入らないものがある</td></tr>
+  </table></div>
+  <ul>
+    <li><b>1年分がそろうのは、翌年の2月9日ごろ</b>：1月〜12月の分をまとめて取得できます</li>
+    <li><b>家族の分は、先に代理人の設定が必要</b>：申告する人と家族の、両方のマイナンバーカードを使います</li>
+    <li><b>子どもの医療費助成に注意</b>：助成で払っていない分まで、払ったように表示されることがあります。実際に払った金額に直しましょう</li>
+  </ul>
+  <p class="note">自費の治療や市販薬には、医療費控除の対象にならないものもあります（美容のための治療、予防のためのビタミン剤など）。交通費は「<a href="kotsuhi.html">対象になる通院の交通費</a>」をどうぞ。</p>
+
+  <h2>入らない分を足す、2つの方法</h2>
+  <ol>
+    <li><b>作成コーナーの画面で、1件ずつ入力する</b>：スマホでもできます。数件ならこれで十分です</li>
+    <li><b>医療費集計フォームを読み込む</b>：件数が多い人向け。ファイルを1つ選ぶだけで、まとめて入ります</li>
+  </ol>
+  <p><b>いちばん気をつけたいのは、二重に入れないこと。</b>マイナポータル連携で取得した医療費は、フォームに入れません。連携を使わずに申告する人は、保険診療の分も全部フォームに入れます。</p>
+
+  <h2>パソコンがないと、フォームは作りにくい</h2>
+  <p>国税庁は、スマホでフォームを使う場合も、<b>パソコンで編集・保存してからスマホに移す</b>ように案内しています。スマホの小さい画面でエクセルの表に打ち込むのも、件数が多いと大変です。</p>
+  <div class="points">
+    <b>「かぷっと医療費」なら、iPhoneだけで作れます</b>
+    <ul>
+      <li>レシートを撮ると、病院名・金額・日付を読み取る</li>
+      <li>通院の交通費や、市販薬、自費の治療も記録できる</li>
+      <li>国税庁の医療費集計フォーム（Ver.3.1）の形で出力し、iPhoneに保存</li>
+    </ul>
+  </div>
+  <p>アプリのフォームには、その年に記録した医療費が全部入ります。マイナポータル連携と一緒に使う場合は、<b>保険診療の分が重ならないか</b>を必ず確かめてください。</p>
+
+  <h2>フォームはどこでダウンロードできる？</h2>
+  <p>国税庁の確定申告特集にある「<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/keisubetsu/iryou-shuukei.htm" target="_blank" rel="noopener">医療費集計フォームのダウンロード</a>」のページから手に入ります。ファイルの形式は .xlsx（エクセル）です。国税庁は、ExcelとLibreOfficeで動作を確認しています。ほかの表計算ソフトでは、うまく動かないことがあります。</p>
+
+  <h2>それぞれの列に書くこと</h2>
+  <div class="table"><table>
+    <tr><th>列</th><th>書くこと</th></tr>
+    <tr><td>医療を受けた人</td><td>氏名（全角10文字以内）</td></tr>
+    <tr><td>病院・薬局などの名称</td><td>支払先の名前（全角20文字以内）</td></tr>
+    <tr><td>医療費の区分</td><td>診療・治療／医薬品購入／介護保険サービス／その他の医療費。あてはまるものを全部選ぶ</td></tr>
+    <tr><td>支払った医療費の金額</td><td>その年に払った、控除の対象になる金額</td></tr>
+    <tr><td>左のうち、補填される金額</td><td>保険金や高額療養費、出産育児一時金などで戻る金額</td></tr>
+    <tr><td>支払年月日</td><td>書かなくてもOK（任意）</td></tr>
+  </table></div>
+
+  <h2>書き方の例</h2>
+  <div class="table"><table>
+    <tr><th>受けた人</th><th>名称</th><th>区分</th><th>金額</th></tr>
+    <tr><td>山田　花子</td><td>みどり歯科</td><td>診療・治療</td><td>48,000</td></tr>
+    <tr><td>山田　花子</td><td>さくら薬局</td><td>医薬品購入</td><td>6,200</td></tr>
+    <tr><td>山田　はる</td><td>そら小児科</td><td>診療・治療</td><td>12,400</td></tr>
+    <tr><td>山田　はる</td><td>JR、市バス</td><td>その他の医療費</td><td>11,040</td></tr>
+  </table></div>
+  <p class="note">名前や金額は見本です。</p>
+
+  <h2>らくに入力する3つのコツ</h2>
+  <ul>
+    <li><b>レシート1枚ずつでなくていい</b>：「受けた人」と「病院」が同じなら、1年分を合計して1行にできます</li>
+    <li><b>交通費は別の行に</b>：区分は「その他の医療費」を選びます（<a href="kotsuhi.html">対象になる交通費</a>）</li>
+    <li><b>フォームの形は変えない</b>：列を足したり、シートを作り直したりすると、読み込めなくなることがあります</li>
+  </ul>
+  <p>入力できるのは995件までです。</p>
+
+  <h2>確定申告書等作成コーナーで読み込む（スマホ・パソコン）</h2>
+  <ol>
+    <li>控除の入力画面で「医療費控除」を選ぶ</li>
+    <li>適用する控除で「医療費控除」を選んで、次へ進む</li>
+    <li>「医療費集計フォームを利用する」を選んで、読み込みの画面へ進む</li>
+    <li>保存したファイルを選んで、読み込む</li>
+    <li>人・病院・金額が正しく入っているか、マイナポータル連携の分と重なっていないか確かめる</li>
+  </ol>
+  <p class="note">集計フォーム Ver.3.1 の説明をもとにしています。マイナポータル連携を使う人など、画面の順番がちがうことがあります。</p>
+
+  <h2>セルフメディケーション税制は、全部自分で入力</h2>
+  <p>セルフメディケーション税制は、対象の市販薬（レシートの★印など）を年に12,000円をこえて買った人が使える制度です。健康診断や予防接種などを受けていることも条件です。医療費控除とは、どちらか一方しか使えません。</p>
+  <ul>
+    <li><b>マイナポータル連携の医療費は使えない</b>：取得ずみの場合は、いったん全部削除してから入力します</li>
+    <li><b>医療費集計フォームも使えない</b>：作成コーナーの画面に、自分で入力します。紙で申告する場合は、専用の明細書を書いて添付します</li>
+  </ul>
+  <p>だからこそ、1年分のレシートを先に整理しておくのが大切です。「かぷっと医療費」では、★印の薬を記録して、どちらの控除が大きいかをくらべられます。有料の「かぷっと プラス」なら、国税庁の様式に合わせた明細書（PDF）も作れます。紙で申告するときの添付や、画面に入力するときの控えに使えます。</p>
+  <p>どちらで申告するか迷っている人は「<a href="10man-ika.html">10万円以下でも医療費控除は受けられる？</a>」も見てみてください。</p>
+
+  <h2>よくある質問</h2>
+  <div class="faq">
+    <details>
+      <summary>領収書は提出しますか？</summary>
+      <p>提出は不要です。ただし、確定申告期限などから5年間は、税務署から見せるように求められることがあるので、手元に保管してください。</p>
+    </details>
+    <details>
+      <summary>スマホだけで使えますか？</summary>
+      <p>読み込みはスマホでもできます。ただし、フォームの編集と保存は、パソコンで行うように国税庁が案内しています。iPhoneだけで用意したいときは、フォームの形で出力できるアプリを使う方法があります。</p>
+    </details>
+    <details>
+      <summary>マイナポータル連携と集計フォームは、一緒に使えますか？</summary>
+      <p>使えます。連携で取得した分のほかに、自費の治療や市販薬、交通費などをフォームで足せます。連携で取得した医療費は、フォームに入れないでください。二重に数えてしまいます。</p>
+    </details>
+    <details>
+      <summary>健康保険の「医療費通知（医療費のお知らせ）」がある場合は？</summary>
+      <p>必要な項目がそろった医療費通知を添付すると、明細書の記入を簡単にできます。同じ医療費を、集計フォームと二重に入れないように気をつけてください。</p>
+    </details>
+    <details>
+      <summary>保険金がまだ決まっていません。</summary>
+      <p>申告するときまでに決まっていない場合は、見込みの金額を書きます。</p>
+    </details>
+  </div>
+
+  <aside class="app-cta">
+    <img src="../04_export.jpg" width="506" height="1100" alt="医療費集計フォームで出力できる画面" loading="lazy">
+    <div>
+      <b>パソコンがなくても、レシートを撮ってフォームが作れる。</b>
+      <p>「かぷっと医療費」は、記録した医療費を国税庁の医療費集計フォーム（Ver.3.1）の形で出力できます。病院ごとにまとめるのもおまかせです。</p>
+      <a class="btn" href="https://apps.apple.com/jp/app/id6835277526"><span><small>iPhone向けアプリ・無料</small>App Storeでダウンロード</span></a>
+    </div>
+  </aside>
+
+  <h2>参考にした情報</h2>
+  <ul class="src">
+    <li><a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/keisubetsu/iryou-shuukei.htm" target="_blank" rel="noopener">国税庁：医療費集計フォームのダウンロード</a></li>
+    <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm" target="_blank" rel="noopener">国税庁：医療費を支払ったとき（No.1120）</a></li>
+    <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1119.htm" target="_blank" rel="noopener">国税庁：医療費控除に関する手続について（No.1119）</a></li>
+    <li><a href="https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/mnp_junbi/kakutei.htm" target="_blank" rel="noopener">国税庁：マイナポータルと連携した所得税確定申告手続</a></li>
+    <li><a href="https://www.keisan.nta.go.jp/r7yokuaru_sp/socat2/socat22/scid1266.html" target="_blank" rel="noopener">確定申告書等作成コーナー：医療費控除の入力方法について</a></li>
+    <li><a href="https://www.keisan.nta.go.jp/r7yokuaru/ocat2/ocat22/cid660.html" target="_blank" rel="noopener">確定申告書等作成コーナー：マイナポータルから取得した情報以外に追加入力する場合</a></li>
+    <li><a href="https://www.keisan.nta.go.jp/r7yokuaru/ocat2/ocat22/cid1071.html" target="_blank" rel="noopener">確定申告書等作成コーナー：セルフメディケーション税制の適用を受ける場合</a></li>
+  </ul>
+  <p class="note">この記事は、2026年12月時点の国税庁の情報をもとに、一般的な内容をまとめたものです。個別の判断は、税務署や税理士にご確認ください。</p>
+
+  <h2>ほかのコラム</h2>
+  <ul>
+    <li><a href="kotsuhi.html">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
+    <li><a href="10man-ika.html">医療費が10万円以下でも医療費控除は受けられる？</a></li>
+  </ul>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div>© 2026 かぷっと医療費</div>
+      <div class="note">本サイト・アプリは国税庁が提供するものではありません。</div>
+    </div>
+    <div><a href="../">トップ</a>　<a href="./">コラム</a>　<a href="../privacy.html">プライバシーポリシー</a></div>
+  </div>
+</footer>
+</body>
+</html>

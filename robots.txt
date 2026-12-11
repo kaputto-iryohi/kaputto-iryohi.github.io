@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kaputto-iryohi.github.io/sitemap.xml
