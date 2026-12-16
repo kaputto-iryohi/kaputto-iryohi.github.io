@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=aeb35802">
+<link rel="stylesheet" href="../style.css?v=d2c3f397">
 <script type="application/ld+json">
 [
  {
@@ -79,11 +79,12 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../"><img src="../icon.png" width="256" height="256" alt="">かぷっと医療費</a>
-    <nav><a href="../">トップ</a><a href="../support.html">サポート</a><a href="./">コラム</a></nav>
+    <nav><a href="../">トップ</a><a href="./" aria-current="true">コラム</a><a href="../support.html">サポート</a></nav>
   </div>
 </header>
 
 <main class="doc article">
+<div class="doc-body">
   <nav class="crumb" aria-label="現在の場所"><a href="../">トップ</a> › <a href="./">コラム</a></nav>
   <h1>医療費控除に通院の交通費は入れられる？対象と記録のしかた</h1>
   <p class="date">更新日：<time datetime="2026-12-11">2026年12月11日</time></p>
@@ -96,8 +97,18 @@
       <li>マイカーのガソリン代・駐車場代は<b>対象外</b></li>
     </ul>
   </div>
+  <details class="toc">
+    <summary>もくじ</summary>
+    <ol>
+      <li><a href="#s1">対象になる交通費・ならない交通費</a></li>
+      <li><a href="#s2">1年分だと、いくらになる？</a></li>
+      <li><a href="#s3">領収書がないときは、メモを残す</a></li>
+      <li><a href="#s4">申告のときの書き方</a></li>
+      <li><a href="#s5">よくある質問</a></li>
+    </ol>
+  </details>
 
-  <h2>対象になる交通費・ならない交通費</h2>
+  <h2 id="s1">対象になる交通費・ならない交通費</h2>
   <div class="table"><table>
     <tr><th>交通費</th><th>医療費控除</th></tr>
     <tr><td>通院の電車代・バス代</td><td>⭕ 対象</td></tr>
@@ -109,7 +120,7 @@
   </table></div>
   <p>ポイントは「治療を受けるために直接必要で、ふつうにかかる運賃かどうか」です。陣痛で急いで病院へ向かうときのタクシー代は、対象になる例として国税庁が紹介しています。</p>
 
-  <h2>1年分だと、いくらになる？</h2>
+  <h2 id="s2">1年分だと、いくらになる？</h2>
   <p>1回は数百円でも、1年分を家族で合わせると大きくなります。</p>
   <form class="calc" onsubmit="return false">
     <label>片道の運賃<span><input id="fare" type="number" inputmode="numeric" min="0" value="230">円</span></label>
@@ -127,7 +138,7 @@
   </script>
   <p class="note">往復で計算しています。子どもの運賃が大人とちがうときは、分けて計算してください。</p>
 
-  <h2>領収書がないときは、メモを残す</h2>
+  <h2 id="s3">領収書がないときは、メモを残す</h2>
   <p>電車やバスは領収書が出ないことが多いので、あとから説明できるように、次の5つを記録しておきましょう。</p>
   <ul>
     <li>通院した日</li>
@@ -138,11 +149,11 @@
   </ul>
   <p>タクシーを使ったときは領収書をもらい、使った理由もメモしておくと安心です。</p>
 
-  <h2>申告のときの書き方</h2>
+  <h2 id="s4">申告のときの書き方</h2>
   <p>医療費控除の明細書や医療費集計フォームでは、交通費は病院代とは別の行にして、区分は「その他の医療費」にします。支払先には鉄道会社やバス会社の名前を書きます。国税庁の集計フォームの入力例も「JR、○×バス」となっています。</p>
   <p>くわしくは「<a href="shukei-form.html">医療費集計フォーム（エクセル）の使い方</a>」をどうぞ。</p>
 
-  <h2>よくある質問</h2>
+  <h2 id="s5">よくある質問</h2>
   <div class="faq">
     <details>
       <summary>過去の通院の交通費も入れられますか？</summary>
@@ -163,7 +174,7 @@
     </div>
   </aside>
 
-  <h2>参考にした情報</h2>
+  <h2 id="s6">参考にした情報</h2>
   <ul class="src">
     <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1122.htm" target="_blank" rel="noopener">国税庁：医療費控除の対象となる医療費（No.1122）</a></li>
     <li><a href="https://www.nta.go.jp/law/shitsugi/shotoku/05/20.htm" target="_blank" rel="noopener">国税庁：患者の世話のための家族の交通費</a></li>
@@ -174,14 +185,35 @@
   </ul>
   <p class="note">この記事は、2026年12月時点の国税庁の情報をもとに、一般的な内容をまとめたものです。個別の判断は、税務署や税理士にご確認ください。</p>
 
-  <h2>ほかのコラム</h2>
-  <ul>
-    <li><a href="ikukyu.html">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
-    <li><a href="furusato.html">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
-    <li><a href="app-erabi.html">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
-    <li><a href="10man-ika.html">医療費が10万円以下でも医療費控除は受けられる？</a></li>
-    <li><a href="shukei-form.html">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
+  <h2 id="s7">ほかのコラム</h2>
+  <ul class="others">
+    <li><a href="ikukyu.html"><img src="img/ikukyu.svg" width="400" height="220" alt="" loading="lazy">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
+    <li><a href="furusato.html"><img src="img/furusato.svg" width="400" height="220" alt="" loading="lazy">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
+    <li><a href="app-erabi.html"><img src="img/app-erabi.svg" width="400" height="220" alt="" loading="lazy">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
+    <li><a href="10man-ika.html"><img src="img/10man-ika.svg" width="400" height="220" alt="" loading="lazy">医療費が10万円以下でも医療費控除は受けられる？</a></li>
+    <li><a href="shukei-form.html"><img src="img/shukei-form.svg" width="400" height="220" alt="" loading="lazy">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
   </ul>
+</div>
+  <aside class="side">
+    <div class="side-box">
+      <b class="side-title">コラム</b>
+      <ul>
+        <li><a href="ikukyu.html">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
+        <li><a href="furusato.html">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
+        <li><a href="app-erabi.html">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
+        <li><a href="kotsuhi.html" aria-current="page">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
+        <li><a href="10man-ika.html">医療費が10万円以下でも医療費控除は受けられる？</a></li>
+        <li><a href="shukei-form.html">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
+      </ul>
+      <a class="side-more" href="./">コラム一覧へ</a>
+    </div>
+    <div class="side-box side-app">
+      <img src="../icon.png" width="256" height="256" alt="">
+      <b>かぷっと医療費</b>
+      <p>家族の医療費を、レシートを撮るだけで記録。控除のラインまであといくらかがわかります。</p>
+      <a class="btn" href="https://apps.apple.com/jp/app/id6835277526"><span><small>iPhone向けアプリ・無料</small>App Storeでダウンロード</span></a>
+    </div>
+  </aside>
 </main>
 
 <footer>
@@ -193,5 +225,6 @@
     <div><a href="../">トップ</a>　<a href="./">コラム</a>　<a href="../privacy.html">プライバシーポリシー</a></div>
   </div>
 </footer>
+<script src="../site.js?v=44a494f9"></script>
 </body>
 </html>

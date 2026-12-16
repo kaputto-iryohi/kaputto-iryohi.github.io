@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=aeb35802">
+<link rel="stylesheet" href="../style.css?v=d2c3f397">
 <script type="application/ld+json">
 [
  {
@@ -79,11 +79,12 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../"><img src="../icon.png" width="256" height="256" alt="">かぷっと医療費</a>
-    <nav><a href="../">トップ</a><a href="../support.html">サポート</a><a href="./">コラム</a></nav>
+    <nav><a href="../">トップ</a><a href="./" aria-current="true">コラム</a><a href="../support.html">サポート</a></nav>
   </div>
 </header>
 
 <main class="doc article">
+<div class="doc-body">
   <nav class="crumb" aria-label="現在の場所"><a href="../">トップ</a> › <a href="./">コラム</a></nav>
   <h1>育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</h1>
   <p class="date">更新日：<time datetime="2026-12-11">2026年12月11日</time></p>
@@ -97,10 +98,23 @@
       <li><b>配偶者控除</b>を受けられる年かもしれない</li>
     </ul>
   </div>
+  <details class="toc">
+    <summary>もくじ</summary>
+    <ol>
+      <li><a href="#s1">だれが申告すると、意味がある？</a></li>
+      <li><a href="#s2">出産した年に、入れられるもの</a></li>
+      <li><a href="#s3">引くお金、引かなくていいお金</a></li>
+      <li><a href="#s4">あなたの家族の場合を計算</a></li>
+      <li><a href="#s5">育休中、ふるさと納税はしてもいい？</a></li>
+      <li><a href="#s6">忘れやすい「配偶者控除」</a></li>
+      <li><a href="#s7">やることの順番</a></li>
+      <li><a href="#s8">よくある質問</a></li>
+    </ol>
+  </details>
 
-  <h2>だれが申告すると、意味がある？</h2>
+  <h2 id="s1">だれが申告すると、意味がある？</h2>
   <p>医療費控除は、納めた税金を安くするしくみです。そのため、<b>今年の税金がない人が申告しても、戻るお金はありません</b>。育児休業給付金、出産手当金、出産育児一時金には税金がかからないので、所得にも数えません。</p>
-  <div class="table"><table>
+  <div class="table cards"><table>
     <tr><th>あなたの今年（1〜12月）</th><th>おすすめ</th></tr>
     <tr><td>ずっと休みで、給与もボーナスもない</td><td><b>配偶者が申告する</b></td></tr>
     <tr><td>途中まで働いた</td><td>源泉徴収票の「源泉徴収税額」を見る。0円なら、戻る所得税はない。0円でなければ、夫婦のどちらが申告するかくらべる</td></tr>
@@ -108,7 +122,7 @@
   </table></div>
   <p>申告できるのは、<b>その医療費を実際に払った人</b>です。配偶者が申告する予定なら、これからの支払いは、配偶者のカードや口座にしておくとはっきりします。</p>
 
-  <h2>出産した年に、入れられるもの</h2>
+  <h2 id="s2">出産した年に、入れられるもの</h2>
   <div class="table"><table>
     <tr><th>費用</th><th>医療費控除</th></tr>
     <tr><td>妊婦健診・検査の自己負担分</td><td>⭕ 対象</td></tr>
@@ -122,7 +136,7 @@
   </table></div>
   <p>上の子の通院や、配偶者の歯の治療など、<b>家族の医療費も全部合わせられます</b>。出産した年は、ラインの10万円に届きやすい年です。</p>
 
-  <h2>引くお金、引かなくていいお金</h2>
+  <h2 id="s3">引くお金、引かなくていいお金</h2>
   <div class="table"><table>
     <tr><th>受け取ったお金</th><th>医療費から引く？</th></tr>
     <tr><td>出産育児一時金（原則50万円）</td><td><b>引く</b>（出産費用から）</td></tr>
@@ -133,7 +147,7 @@
   <p><b>引きすぎに注意しましょう。</b>たとえば出産費用が48万円で、一時金が50万円なら、引くのは48万円までです。余った2万円を、ほかの医療費から引く必要はありません。</p>
   <p>一時金が病院に直接支払われた場合、窓口で払うのは差額だけです。集計するときは、出産費用の総額から一時金を引いて考えます。</p>
 
-  <h2>あなたの家族の場合を計算</h2>
+  <h2 id="s4">あなたの家族の場合を計算</h2>
   <form class="calc" onsubmit="return false">
     <label>出産・入院の総額<span><input id="birth" type="number" inputmode="numeric" min="0" value="550000">円</span></label>
     <label>出産育児一時金など<span><input id="lump" type="number" inputmode="numeric" min="0" value="500000">円</span></label>
@@ -159,7 +173,7 @@
   </script>
   <p class="note">所得税の還付と、翌年の住民税が安くなる分を合わせた目安です。課税所得は<b>申告する人</b>のもので、源泉徴収票の「給与所得控除後の金額」から「所得控除の額の合計額」を引いた金額です。控除のラインが10万円の人の計算です。所得が200万円未満の人は、<a href="10man-ika.html">ラインが10万円より低くなります</a>。</p>
 
-  <h2>育休中、ふるさと納税はしてもいい？</h2>
+  <h2 id="s5">育休中、ふるさと納税はしてもいい？</h2>
   <p>ふるさと納税も、税金から引いてもらうしくみです。<b>今年の給与がまったくなければ、上限は0円。</b>寄附した金額が、ほぼそのまま自己負担になります。</p>
   <ul>
     <li><b>ずっと休みで給与なし</b>：自分の名義ではしない。するなら、所得のある配偶者の名義で</li>
@@ -168,7 +182,7 @@
   <p>まちがえやすいのが住民税です。育休中も住民税を払っていることがありますが、それは<b>去年の所得</b>の分です。今年の寄附の上限は、<b>今年の所得</b>で決まります。去年と同じ金額で寄附すると、上限をこえることがあります。</p>
   <p>配偶者の上限を使うなら、寄附の申し込みも、支払いのカードも、配偶者の名義にそろえます。配偶者が医療費控除を申告する場合は、<a href="furusato.html">ワンストップ特例が使えなくなる</a>ので、ふるさと納税の分もいっしょに申告しましょう。</p>
 
-  <h2>忘れやすい「配偶者控除」</h2>
+  <h2 id="s6">忘れやすい「配偶者控除」</h2>
   <p>育休で今年の給与が少ないと、配偶者の側で<b>配偶者控除</b>を受けられることがあります。ふだんは共働きで対象にならない家庭も、確かめてみましょう。</p>
   <div class="table"><table>
     <tr><th>育休中の人の今年の所得</th><th>受けられる控除</th></tr>
@@ -178,7 +192,7 @@
   <p class="note">2026年（令和8年）分の金額です。控除を受ける人の所得が1,000万円をこえると、受けられません。育児休業給付金や出産手当金は、所得にふくめません。</p>
   <p>会社の年末調整で申告するのが基本です。間に合わなかった場合は、医療費控除といっしょに確定申告で受けられます。</p>
 
-  <h2>やることの順番</h2>
+  <h2 id="s7">やることの順番</h2>
   <ol>
     <li>今年の、家族全員の医療費を合計する</li>
     <li>出産育児一時金などを引く</li>
@@ -187,7 +201,7 @@
     <li>翌年、医療費控除とふるさと納税をいっしょに確定申告する</li>
   </ol>
 
-  <h2>よくある質問</h2>
+  <h2 id="s8">よくある質問</h2>
   <div class="faq">
     <details>
       <summary>12月に出産して、1月に支払いました。どちらの年に入りますか？</summary>
@@ -220,7 +234,7 @@
     </div>
   </aside>
 
-  <h2>参考にした情報</h2>
+  <h2 id="s9">参考にした情報</h2>
   <ul class="src">
     <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1124.htm" target="_blank" rel="noopener">国税庁：医療費控除の対象となる出産費用の具体例（No.1124）</a></li>
     <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1126.htm" target="_blank" rel="noopener">国税庁：医療費控除の対象となる入院費用の具体例（No.1126）</a></li>
@@ -233,14 +247,35 @@
   </ul>
   <p class="note">この記事は、2026年12月時点の国税庁・厚生労働省・総務省の情報をもとに、一般的な内容をまとめたものです。個別の判断は、税務署や税理士、お住まいの市区町村にご確認ください。</p>
 
-  <h2>ほかのコラム</h2>
-  <ul>
-    <li><a href="furusato.html">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
-    <li><a href="10man-ika.html">医療費が10万円以下でも医療費控除は受けられる？</a></li>
-    <li><a href="app-erabi.html">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
-    <li><a href="kotsuhi.html">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
-    <li><a href="shukei-form.html">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
+  <h2 id="s10">ほかのコラム</h2>
+  <ul class="others">
+    <li><a href="furusato.html"><img src="img/furusato.svg" width="400" height="220" alt="" loading="lazy">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
+    <li><a href="10man-ika.html"><img src="img/10man-ika.svg" width="400" height="220" alt="" loading="lazy">医療費が10万円以下でも医療費控除は受けられる？</a></li>
+    <li><a href="app-erabi.html"><img src="img/app-erabi.svg" width="400" height="220" alt="" loading="lazy">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
+    <li><a href="kotsuhi.html"><img src="img/kotsuhi.svg" width="400" height="220" alt="" loading="lazy">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
+    <li><a href="shukei-form.html"><img src="img/shukei-form.svg" width="400" height="220" alt="" loading="lazy">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
   </ul>
+</div>
+  <aside class="side">
+    <div class="side-box">
+      <b class="side-title">コラム</b>
+      <ul>
+        <li><a href="ikukyu.html" aria-current="page">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
+        <li><a href="furusato.html">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
+        <li><a href="app-erabi.html">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
+        <li><a href="kotsuhi.html">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
+        <li><a href="10man-ika.html">医療費が10万円以下でも医療費控除は受けられる？</a></li>
+        <li><a href="shukei-form.html">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
+      </ul>
+      <a class="side-more" href="./">コラム一覧へ</a>
+    </div>
+    <div class="side-box side-app">
+      <img src="../icon.png" width="256" height="256" alt="">
+      <b>かぷっと医療費</b>
+      <p>家族の医療費を、レシートを撮るだけで記録。控除のラインまであといくらかがわかります。</p>
+      <a class="btn" href="https://apps.apple.com/jp/app/id6835277526"><span><small>iPhone向けアプリ・無料</small>App Storeでダウンロード</span></a>
+    </div>
+  </aside>
 </main>
 
 <footer>
@@ -252,5 +287,6 @@
     <div><a href="../">トップ</a>　<a href="./">コラム</a>　<a href="../privacy.html">プライバシーポリシー</a></div>
   </div>
 </footer>
+<script src="../site.js?v=44a494f9"></script>
 </body>
 </html>

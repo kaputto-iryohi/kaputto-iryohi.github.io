@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=aeb35802">
+<link rel="stylesheet" href="../style.css?v=d2c3f397">
 <script type="application/ld+json">
 [
  {
@@ -79,11 +79,12 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../"><img src="../icon.png" width="256" height="256" alt="">かぷっと医療費</a>
-    <nav><a href="../">トップ</a><a href="../support.html">サポート</a><a href="./">コラム</a></nav>
+    <nav><a href="../">トップ</a><a href="./" aria-current="true">コラム</a><a href="../support.html">サポート</a></nav>
   </div>
 </header>
 
 <main class="doc article">
+<div class="doc-body">
   <nav class="crumb" aria-label="現在の場所"><a href="../">トップ</a> › <a href="./">コラム</a></nav>
   <h1>医療費控除におすすめのアプリは？選び方7つのポイント</h1>
   <p class="date">更新日：<time datetime="2026-12-11">2026年12月11日</time></p>
@@ -99,18 +100,27 @@
       <li>健康保険の診察だけなら、<b>マイナポータル連携で足りる</b>こともある</li>
     </ul>
   </div>
+  <details class="toc">
+    <summary>もくじ</summary>
+    <ol>
+      <li><a href="#s1">そもそも、アプリは必要？</a></li>
+      <li><a href="#s2">アプリ選び、7つのポイント</a></li>
+      <li><a href="#s3">「かぷっと医療費」の場合</a></li>
+      <li><a href="#s4">よくある質問</a></li>
+    </ol>
+  </details>
 
-  <h2>そもそも、アプリは必要？</h2>
+  <h2 id="s1">そもそも、アプリは必要？</h2>
   <p>医療費の集計には、おもに3つの方法があります。自分に合うものを選びましょう。</p>
-  <div class="table"><table>
+  <div class="table cards"><table>
     <tr><th>方法</th><th>向いている人</th><th>気をつけること</th></tr>
-    <tr><td>マイナポータル連携</td><td>健康保険を使った診察や薬が中心の人</td><td>自費の治療・市販薬・交通費は、原則、自分で足す</td></tr>
-    <tr><td>エクセルの集計表</td><td>パソコンに慣れている人</td><td>国税庁が無料で配布。全部手入力で、編集はパソコンが前提</td></tr>
-    <tr><td>アプリ</td><td>レシートが多い家族、スマホで済ませたい人</td><td>アプリによって、できることや料金がちがう</td></tr>
+    <tr><td>マイナポータル連携</td><td data-label="向いている人">健康保険を使った診察や薬が中心の人</td><td data-label="気をつけること">自費の治療・市販薬・交通費は、原則、自分で足す</td></tr>
+    <tr><td>エクセルの集計表</td><td data-label="向いている人">パソコンに慣れている人</td><td data-label="気をつけること">国税庁が無料で配布。全部手入力で、編集はパソコンが前提</td></tr>
+    <tr><td>アプリ</td><td data-label="向いている人">レシートが多い家族、スマホで済ませたい人</td><td data-label="気をつけること">アプリによって、できることや料金がちがう</td></tr>
   </table></div>
   <p>マイナポータル連携で入らない医療費については「<a href="shukei-form.html">医療費集計フォームの使い方</a>」で説明しています。</p>
 
-  <h2>アプリ選び、7つのポイント</h2>
+  <h2 id="s2">アプリ選び、7つのポイント</h2>
   <ol>
     <li><b>レシートを撮って入力できるか</b>：病院名・金額・日付を読み取れると、手入力がぐっと減ります。読みまちがいもあるので、直しやすさも大切です</li>
     <li><b>家族の分を、人ごとに記録できるか</b>：医療費控除は、生計を一にする家族の分をまとめて申告できます。登録できる人数も確かめましょう</li>
@@ -121,9 +131,9 @@
     <li><b>無料でどこまで使えるか</b>：件数・人数・出力できる年に制限があることがあります。自動で更新される料金かどうかも確かめましょう</li>
   </ol>
 
-  <h2>「かぷっと医療費」の場合</h2>
+  <h2 id="s3">「かぷっと医療費」の場合</h2>
   <p>「かぷっと医療費」は、<b>レシートを撮るだけで、家族の医療費をまとめられるiPhoneアプリ</b>です。7つのポイントに当てはめると、こうなります。</p>
-  <div class="table"><table>
+  <div class="table cards"><table>
     <tr><th>ポイント</th><th>かぷっと医療費</th></tr>
     <tr><td>レシートの撮影</td><td>病院名・金額・日付を読み取り。まちがいは直せる</td></tr>
     <tr><td>家族の記録</td><td>色分けして記録。無料は3人まで、プラスは人数の制限なし</td></tr>
@@ -149,7 +159,7 @@
     <li><b>健康保険の診察だけで、件数も少ない</b>：マイナポータル連携だけで足りるかもしれません</li>
   </ul>
 
-  <h2>よくある質問</h2>
+  <h2 id="s4">よくある質問</h2>
   <div class="faq">
     <details open>
       <summary>レシートを撮るだけで使える、医療費控除のアプリはありますか？</summary>
@@ -182,7 +192,7 @@
     </div>
   </aside>
 
-  <h2>参考にした情報</h2>
+  <h2 id="s5">参考にした情報</h2>
   <ul class="src">
     <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm" target="_blank" rel="noopener">国税庁：医療費を支払ったとき（No.1120）</a></li>
     <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1119.htm" target="_blank" rel="noopener">国税庁：医療費控除に関する手続について（No.1119）</a></li>
@@ -193,14 +203,35 @@
   </ul>
   <p class="note">この記事は、2026年12月時点の情報をもとに、一般的な内容をまとめたものです。個別の判断は、税務署や税理士にご確認ください。</p>
 
-  <h2>ほかのコラム</h2>
-  <ul>
-    <li><a href="ikukyu.html">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
-    <li><a href="furusato.html">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
-    <li><a href="kotsuhi.html">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
-    <li><a href="10man-ika.html">医療費が10万円以下でも医療費控除は受けられる？</a></li>
-    <li><a href="shukei-form.html">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
+  <h2 id="s6">ほかのコラム</h2>
+  <ul class="others">
+    <li><a href="ikukyu.html"><img src="img/ikukyu.svg" width="400" height="220" alt="" loading="lazy">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
+    <li><a href="furusato.html"><img src="img/furusato.svg" width="400" height="220" alt="" loading="lazy">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
+    <li><a href="kotsuhi.html"><img src="img/kotsuhi.svg" width="400" height="220" alt="" loading="lazy">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
+    <li><a href="10man-ika.html"><img src="img/10man-ika.svg" width="400" height="220" alt="" loading="lazy">医療費が10万円以下でも医療費控除は受けられる？</a></li>
+    <li><a href="shukei-form.html"><img src="img/shukei-form.svg" width="400" height="220" alt="" loading="lazy">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
   </ul>
+</div>
+  <aside class="side">
+    <div class="side-box">
+      <b class="side-title">コラム</b>
+      <ul>
+        <li><a href="ikukyu.html">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
+        <li><a href="furusato.html">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
+        <li><a href="app-erabi.html" aria-current="page">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
+        <li><a href="kotsuhi.html">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
+        <li><a href="10man-ika.html">医療費が10万円以下でも医療費控除は受けられる？</a></li>
+        <li><a href="shukei-form.html">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
+      </ul>
+      <a class="side-more" href="./">コラム一覧へ</a>
+    </div>
+    <div class="side-box side-app">
+      <img src="../icon.png" width="256" height="256" alt="">
+      <b>かぷっと医療費</b>
+      <p>家族の医療費を、レシートを撮るだけで記録。控除のラインまであといくらかがわかります。</p>
+      <a class="btn" href="https://apps.apple.com/jp/app/id6835277526"><span><small>iPhone向けアプリ・無料</small>App Storeでダウンロード</span></a>
+    </div>
+  </aside>
 </main>
 
 <footer>
@@ -212,5 +243,6 @@
     <div><a href="../">トップ</a>　<a href="./">コラム</a>　<a href="../privacy.html">プライバシーポリシー</a></div>
   </div>
 </footer>
+<script src="../site.js?v=44a494f9"></script>
 </body>
 </html>

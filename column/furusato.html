@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=aeb35802">
+<link rel="stylesheet" href="../style.css?v=d2c3f397">
 <script type="application/ld+json">
 [
  {
@@ -79,11 +79,12 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../"><img src="../icon.png" width="256" height="256" alt="">かぷっと医療費</a>
-    <nav><a href="../">トップ</a><a href="../support.html">サポート</a><a href="./">コラム</a></nav>
+    <nav><a href="../">トップ</a><a href="./" aria-current="true">コラム</a><a href="../support.html">サポート</a></nav>
   </div>
 </header>
 
 <main class="doc article">
+<div class="doc-body">
   <nav class="crumb" aria-label="現在の場所"><a href="../">トップ</a> › <a href="./">コラム</a></nav>
   <h1>医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</h1>
   <p class="date">更新日：<time datetime="2026-12-11">2026年12月11日</time></p>
@@ -97,18 +98,31 @@
       <li>入れ忘れて申告しても、<b>あとから直せる</b></li>
     </ul>
   </div>
+  <details class="toc">
+    <summary>もくじ</summary>
+    <ol>
+      <li><a href="#s1">なぜ、使えなくなるの？</a></li>
+      <li><a href="#s2">入れ忘れると、いくら損をする？</a></li>
+      <li><a href="#s3">あなたの場合を計算</a></li>
+      <li><a href="#s4">ふるさと納税の上限は、少し下がる</a></li>
+      <li><a href="#s5">申告に必要なもの</a></li>
+      <li><a href="#s6">申告の流れ</a></li>
+      <li><a href="#s7">もう申告してしまった。入れ忘れたときは？</a></li>
+      <li><a href="#s8">よくある質問</a></li>
+    </ol>
+  </details>
 
-  <h2>なぜ、使えなくなるの？</h2>
+  <h2 id="s1">なぜ、使えなくなるの？</h2>
   <p>ワンストップ特例は、<b>確定申告をしない人のための</b>しくみです。ふるさと納税先が5つの自治体までなら、申請書を送るだけで控除を受けられます。</p>
   <p>医療費控除は、会社の年末調整では受けられず、確定申告が必要です。申告をすると、先に出していたワンストップ特例の申請は、なかったことになります。医療費控除のために住民税の申告をする場合も同じです。</p>
-  <div class="table"><table>
+  <div class="table cards"><table>
     <tr><th>あなたの状況</th><th>やること</th></tr>
     <tr><td>ふるさと納税だけ（5自治体まで）</td><td>ワンストップ特例でOK。確定申告は原則いらない</td></tr>
     <tr><td>医療費控除だけ</td><td>医療費控除の確定申告をする</td></tr>
     <tr><td><b>医療費控除と、ふるさと納税の両方</b></td><td><b>両方を、1つの確定申告に入れる</b></td></tr>
   </table></div>
 
-  <h2>入れ忘れると、いくら損をする？</h2>
+  <h2 id="s2">入れ忘れると、いくら損をする？</h2>
   <p>国税庁も、ふるさと納税を入れずに申告してしまうまちがいが多い、と案内しています。たとえば、こんな家族の場合を見てみましょう。</p>
   <ul>
     <li>1年の医療費：18万円（保険金などで戻ったお金を引いた金額）</li>
@@ -122,7 +136,7 @@
   </table></div>
   <p>医療費控除だけを申告して、ふるさと納税を忘れると、約16,200円のために<b>約48,000円の控除をのがす</b>ことになります。差し引き約31,800円の損です。</p>
 
-  <h2>あなたの場合を計算</h2>
+  <h2 id="s3">あなたの場合を計算</h2>
   <form class="calc" onsubmit="return false">
     <label>1年の医療費の合計<span><input id="med" type="number" inputmode="numeric" min="0" value="180000">円</span></label>
     <label>ふるさと納税の合計<span><input id="furu" type="number" inputmode="numeric" min="0" value="50000">円</span></label>
@@ -147,7 +161,7 @@
   </script>
   <p class="note">目安です。ふるさと納税が上限の範囲内で、控除のラインが10万円の人の計算です。課税所得は、源泉徴収票の「給与所得控除後の金額」から「所得控除の額の合計額」を引いた金額です。所得が200万円未満の人は、<a href="10man-ika.html">控除のラインが10万円より低くなります</a>。</p>
 
-  <h2>ふるさと納税の上限は、少し下がる</h2>
+  <h2 id="s4">ふるさと納税の上限は、少し下がる</h2>
   <p>ふるさと納税で、自己負担が2,000円ですむ上限は、住民税の金額をもとに決まります。医療費控除をすると住民税が安くなるので、上限も少しだけ下がります。下の表は、<b>医療費控除の額10万円につき</b>、いくら下がるかの目安です。</p>
   <div class="table"><table>
     <tr><th>所得税率</th><th>下がる上限の目安</th></tr>
@@ -159,7 +173,7 @@
   <p class="note">「医療費控除の額」は、医療費そのものではなく、控除のラインをこえた金額です。総務省が公開している計算式から計算しました。</p>
   <p>大きくは変わりませんが、上限ぎりぎりまで寄附する予定の人は注意が必要です。<b>12月は、先に1年の医療費を合計してから、残りの寄附額を決める</b>と安心です。寄附のサイトで上限を調べるときは、医療費控除の額も入れられる、くわしいシミュレーションを使いましょう。</p>
 
-  <h2>申告に必要なもの</h2>
+  <h2 id="s5">申告に必要なもの</h2>
   <ul>
     <li><b>源泉徴収票</b>：会社員やパートの人</li>
     <li><b>医療費の合計がわかるもの</b>：家族の分もまとめた明細書や、<a href="shukei-form.html">医療費集計フォーム</a></li>
@@ -169,7 +183,7 @@
   </ul>
   <p>マイナポータル連携を使うと、ふるさと納税の証明書のデータを、申告書に自動で入れることもできます。使うには、先に準備が必要です。</p>
 
-  <h2>申告の流れ</h2>
+  <h2 id="s6">申告の流れ</h2>
   <ol>
     <li>1年の医療費を、家族の分もふくめて合計する</li>
     <li>ふるさと納税をした自治体と金額を、<b>全部</b>書き出す</li>
@@ -179,11 +193,11 @@
   </ol>
   <p>確定申告をすると、ふるさと納税の控除は「所得税の還付」と「翌年度の住民税の減額」に分かれます。ワンストップ特例のときは、全部が住民税から引かれます。戻り方はちがいますが、上限の範囲内なら、自己負担はどちらも原則2,000円です。</p>
 
-  <h2>もう申告してしまった。入れ忘れたときは？</h2>
+  <h2 id="s7">もう申告してしまった。入れ忘れたときは？</h2>
   <p>「<b>更正の請求</b>」という手続きで、ふるさと納税の控除をあとから足せます。確定申告書等作成コーナーの「更正の請求書・修正申告書作成コーナー」から作れます。</p>
   <p>もともと所得税が0円の人など、足しても所得税の金額が変わらない場合は、更正の請求ができません。そのときは、お住まいの市区町村に相談してください。</p>
 
-  <h2>よくある質問</h2>
+  <h2 id="s8">よくある質問</h2>
   <div class="faq">
     <details>
       <summary>医療費控除をする予定なら、ワンストップ特例の申請書は出さなくていい？</summary>
@@ -216,7 +230,7 @@
     </div>
   </aside>
 
-  <h2>参考にした情報</h2>
+  <h2 id="s9">参考にした情報</h2>
   <ul class="src">
     <li><a href="https://www.nta.go.jp/about/organization/tokyo/topics/furusato_nozei_onestop/index.htm" target="_blank" rel="noopener">国税庁：「ふるさと納税ワンストップ特例」の申請書を提出された方</a></li>
     <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1155.htm" target="_blank" rel="noopener">国税庁：ふるさと納税（No.1155）</a></li>
@@ -227,14 +241,35 @@
   </ul>
   <p class="note">この記事は、2026年12月時点の国税庁と総務省の情報をもとに、一般的な内容をまとめたものです。個別の判断は、税務署や税理士、お住まいの市区町村にご確認ください。</p>
 
-  <h2>ほかのコラム</h2>
-  <ul>
-    <li><a href="ikukyu.html">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
-    <li><a href="10man-ika.html">医療費が10万円以下でも医療費控除は受けられる？</a></li>
-    <li><a href="app-erabi.html">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
-    <li><a href="kotsuhi.html">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
-    <li><a href="shukei-form.html">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
+  <h2 id="s10">ほかのコラム</h2>
+  <ul class="others">
+    <li><a href="ikukyu.html"><img src="img/ikukyu.svg" width="400" height="220" alt="" loading="lazy">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
+    <li><a href="10man-ika.html"><img src="img/10man-ika.svg" width="400" height="220" alt="" loading="lazy">医療費が10万円以下でも医療費控除は受けられる？</a></li>
+    <li><a href="app-erabi.html"><img src="img/app-erabi.svg" width="400" height="220" alt="" loading="lazy">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
+    <li><a href="kotsuhi.html"><img src="img/kotsuhi.svg" width="400" height="220" alt="" loading="lazy">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
+    <li><a href="shukei-form.html"><img src="img/shukei-form.svg" width="400" height="220" alt="" loading="lazy">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
   </ul>
+</div>
+  <aside class="side">
+    <div class="side-box">
+      <b class="side-title">コラム</b>
+      <ul>
+        <li><a href="ikukyu.html">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
+        <li><a href="furusato.html" aria-current="page">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
+        <li><a href="app-erabi.html">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
+        <li><a href="kotsuhi.html">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
+        <li><a href="10man-ika.html">医療費が10万円以下でも医療費控除は受けられる？</a></li>
+        <li><a href="shukei-form.html">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
+      </ul>
+      <a class="side-more" href="./">コラム一覧へ</a>
+    </div>
+    <div class="side-box side-app">
+      <img src="../icon.png" width="256" height="256" alt="">
+      <b>かぷっと医療費</b>
+      <p>家族の医療費を、レシートを撮るだけで記録。控除のラインまであといくらかがわかります。</p>
+      <a class="btn" href="https://apps.apple.com/jp/app/id6835277526"><span><small>iPhone向けアプリ・無料</small>App Storeでダウンロード</span></a>
+    </div>
+  </aside>
 </main>
 
 <footer>
@@ -246,5 +281,6 @@
     <div><a href="../">トップ</a>　<a href="./">コラム</a>　<a href="../privacy.html">プライバシーポリシー</a></div>
   </div>
 </footer>
+<script src="../site.js?v=44a494f9"></script>
 </body>
 </html>

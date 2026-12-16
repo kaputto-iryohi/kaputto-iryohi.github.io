@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=aeb35802">
+<link rel="stylesheet" href="../style.css?v=d2c3f397">
 <script type="application/ld+json">
 [
  {
@@ -79,11 +79,12 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../"><img src="../icon.png" width="256" height="256" alt="">かぷっと医療費</a>
-    <nav><a href="../">トップ</a><a href="../support.html">サポート</a><a href="./">コラム</a></nav>
+    <nav><a href="../">トップ</a><a href="./" aria-current="true">コラム</a><a href="../support.html">サポート</a></nav>
   </div>
 </header>
 
 <main class="doc article">
+<div class="doc-body">
   <nav class="crumb" aria-label="現在の場所"><a href="../">トップ</a> › <a href="./">コラム</a></nav>
   <h1>医療費が10万円以下でも医療費控除は受けられる？</h1>
   <p class="date">更新日：<time datetime="2026-12-11">2026年12月11日</time></p>
@@ -96,8 +97,19 @@
       <li>家族の分や交通費も<b>合計できる</b></li>
     </ul>
   </div>
+  <details class="toc">
+    <summary>もくじ</summary>
+    <ol>
+      <li><a href="#s1">控除のラインは、人によってちがう</a></li>
+      <li><a href="#s2">あなたのラインを計算</a></li>
+      <li><a href="#s3">ラインをこえても、戻らないことがある</a></li>
+      <li><a href="#s4">合計に入れ忘れやすいもの</a></li>
+      <li><a href="#s5">それでも届かないときは「セルフメディケーション税制」</a></li>
+      <li><a href="#s6">よくある質問</a></li>
+    </ol>
+  </details>
 
-  <h2>控除のラインは、人によってちがう</h2>
+  <h2 id="s1">控除のラインは、人によってちがう</h2>
   <p>医療費控除は、1年間（1月1日〜12月31日）に払った医療費から、保険金などで戻ったお金を引いた金額がラインをこえると受けられます。ラインは10万円ですが、<b>総所得金額等が200万円未満の人は「所得の5%」</b>になります。</p>
   <p>「所得」は年収とはちがいます。会社員やパートの人は、年収から給与所得控除を引いた金額です。源泉徴収票の「給与所得控除後の金額」を見るとわかります。</p>
   <div class="table"><table>
@@ -109,7 +121,7 @@
   </table></div>
   <p class="note">2026年（令和8年）分の給与所得控除で計算しています。ほかの収入がある人は金額が変わります。</p>
 
-  <h2>あなたのラインを計算</h2>
+  <h2 id="s2">あなたのラインを計算</h2>
   <form class="calc" onsubmit="return false">
     <label>年収（給与だけの人）<span><input id="salary" type="number" inputmode="numeric" min="0" value="250">万円</span></label>
     <label>1年の医療費の合計<span><input id="med" type="number" inputmode="numeric" min="0" value="90000">円</span></label>
@@ -141,22 +153,22 @@
   </script>
   <p class="note">2026年分の目安です。医療費は、保険金などで戻ったお金を引いた金額を入れてください。</p>
 
-  <h2>ラインをこえても、戻らないことがある</h2>
+  <h2 id="s3">ラインをこえても、戻らないことがある</h2>
   <p>医療費控除は「払った税金が戻る」しくみです。もともと所得税がかかっていない人は、申告しても所得税は戻りません。源泉徴収票の「源泉徴収税額」が0円かどうかを見てみましょう。</p>
   <p>その場合でも、住民税がかかっている人は、申告によって翌年の住民税が安くなることがあります。くわしくはお住まいの市区町村にご確認ください。</p>
 
-  <h2>合計に入れ忘れやすいもの</h2>
+  <h2 id="s4">合計に入れ忘れやすいもの</h2>
   <ul>
     <li><b>家族の分</b>：生計を一にする家族の医療費は、払った人がまとめて申告できます。共働きの夫婦でも同じです</li>
     <li><b>通院の交通費</b>：電車代・バス代（<a href="kotsuhi.html">くわしくはこちら</a>）</li>
     <li><b>治療のための市販薬</b>：かぜ薬など。病気の予防や健康づくりのためのビタミン剤は入りません</li>
   </ul>
 
-  <h2>それでも届かないときは「セルフメディケーション税制」</h2>
+  <h2 id="s5">それでも届かないときは「セルフメディケーション税制」</h2>
   <p>対象の市販薬を家族で年に<b>12,000円をこえて</b>買っていれば、こえた分（最高88,000円）が控除になります。健康診断や予防接種などを受けていることが条件です。対象の薬は、レシートに★などの印がついています。</p>
   <p>医療費控除とは<b>どちらか一方だけ</b>で、申告したあとに選び直すことはできません。先に両方を計算して比べましょう。</p>
 
-  <h2>よくある質問</h2>
+  <h2 id="s6">よくある質問</h2>
   <div class="faq">
     <details>
       <summary>何年分かを合計できますか？</summary>
@@ -189,7 +201,7 @@
     </div>
   </aside>
 
-  <h2>参考にした情報</h2>
+  <h2 id="s7">参考にした情報</h2>
   <ul class="src">
     <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm" target="_blank" rel="noopener">国税庁：医療費を支払ったとき（No.1120）</a></li>
     <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm" target="_blank" rel="noopener">国税庁：給与所得控除（No.1410）</a></li>
@@ -199,14 +211,35 @@
   </ul>
   <p class="note">この記事は、2026年12月時点の国税庁の情報をもとに、一般的な内容をまとめたものです。個別の判断は、税務署や税理士にご確認ください。</p>
 
-  <h2>ほかのコラム</h2>
-  <ul>
-    <li><a href="ikukyu.html">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
-    <li><a href="furusato.html">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
-    <li><a href="app-erabi.html">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
-    <li><a href="kotsuhi.html">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
-    <li><a href="shukei-form.html">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
+  <h2 id="s8">ほかのコラム</h2>
+  <ul class="others">
+    <li><a href="ikukyu.html"><img src="img/ikukyu.svg" width="400" height="220" alt="" loading="lazy">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
+    <li><a href="furusato.html"><img src="img/furusato.svg" width="400" height="220" alt="" loading="lazy">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
+    <li><a href="app-erabi.html"><img src="img/app-erabi.svg" width="400" height="220" alt="" loading="lazy">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
+    <li><a href="kotsuhi.html"><img src="img/kotsuhi.svg" width="400" height="220" alt="" loading="lazy">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
+    <li><a href="shukei-form.html"><img src="img/shukei-form.svg" width="400" height="220" alt="" loading="lazy">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
   </ul>
+</div>
+  <aside class="side">
+    <div class="side-box">
+      <b class="side-title">コラム</b>
+      <ul>
+        <li><a href="ikukyu.html">育休中・出産した年の医療費控除とふるさと納税｜だれが申告する？</a></li>
+        <li><a href="furusato.html">医療費控除をすると、ふるさと納税のワンストップ特例は使えない？</a></li>
+        <li><a href="app-erabi.html">医療費控除におすすめのアプリは？選び方7つのポイント</a></li>
+        <li><a href="kotsuhi.html">医療費控除に通院の交通費は入れられる？対象と記録のしかた</a></li>
+        <li><a href="10man-ika.html" aria-current="page">医療費が10万円以下でも医療費控除は受けられる？</a></li>
+        <li><a href="shukei-form.html">医療費集計フォームの使い方｜パソコンなし、スマホで作るには</a></li>
+      </ul>
+      <a class="side-more" href="./">コラム一覧へ</a>
+    </div>
+    <div class="side-box side-app">
+      <img src="../icon.png" width="256" height="256" alt="">
+      <b>かぷっと医療費</b>
+      <p>家族の医療費を、レシートを撮るだけで記録。控除のラインまであといくらかがわかります。</p>
+      <a class="btn" href="https://apps.apple.com/jp/app/id6835277526"><span><small>iPhone向けアプリ・無料</small>App Storeでダウンロード</span></a>
+    </div>
+  </aside>
 </main>
 
 <footer>
@@ -218,5 +251,6 @@
     <div><a href="../">トップ</a>　<a href="./">コラム</a>　<a href="../privacy.html">プライバシーポリシー</a></div>
   </div>
 </footer>
+<script src="../site.js?v=44a494f9"></script>
 </body>
 </html>
