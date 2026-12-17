@@ -301,3 +301,20 @@ footer a { color: var(--sub); }
 }
 @media (max-width: 350px) { .top nav a[href="#features"], .top nav a:first-child { display: none; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .appbar { transition: none; } }
+
+/* お知らせ */
+.news-list { list-style: none; padding: 0; margin: 24px 0 0; }
+.news-item { padding: 22px 0; border-bottom: 1px solid var(--line); }
+.news-item:first-child { border-top: 1px solid var(--line); }
+.doc .news-item h2 { margin: 8px 0 6px; padding: 0; border: 0; font-size: 1.05rem; line-height: 1.6; }
+.news-item p { margin: 0 0 6px; }
+.news-meta, .news-mini a { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.news-meta time, .news-mini time { color: var(--sub); font-size: 0.85rem; white-space: nowrap; }
+.news-tag { font-size: 0.75rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; white-space: nowrap; background: var(--pink-soft); color: var(--pink); }
+.news-tag.column { background: #e3f4ee; color: #2f7d62; }
+.news-mini { list-style: none; max-width: 760px; margin: 24px auto 16px; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.news-mini li + li { border-top: 1px solid var(--line); }
+.news-mini a { padding: 16px 22px; color: var(--text); text-decoration: none; }
+.news-mini a:hover .news-title { color: var(--pink); }
+.news-title { flex: 1 1 18em; font-weight: 500; }
+@media (max-width: 560px) { .news-mini a { padding: 14px 16px; gap: 4px 10px; } .news-title { flex-basis: 100%; } }
