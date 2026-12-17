@@ -318,3 +318,11 @@ footer a { color: var(--sub); }
 .news-mini a:hover .news-title { color: var(--pink); }
 .news-title { flex: 1 1 18em; font-weight: 500; }
 @media (max-width: 560px) { .news-mini a { padding: 14px 16px; gap: 4px 10px; } .news-title { flex-basis: 100%; } }
+.news-bar { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); position: relative; }
+.news-bar a { display: flex; align-items: center; gap: 12px; max-width: 760px; margin: 0 auto; padding: 14px 0; color: var(--text); text-decoration: none; font-size: 0.93rem; }
+.news-bar a:hover .news-title { color: var(--pink); }
+.news-bar .news-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.news-bar time { color: var(--sub); font-size: 0.85rem; white-space: nowrap; }
+.news-new { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.05em; color: #fff; background: var(--pink); padding: 2px 8px; border-radius: 999px; }
+.news-arrow { color: var(--sub); font-size: 1.3rem; line-height: 1; }
+@media (max-width: 560px) { .news-bar a { gap: 8px; padding: 12px 0; font-size: 0.88rem; } .news-bar time { font-size: 0.78rem; } }

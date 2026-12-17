@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=f5bd1376">
+<link rel="stylesheet" href="style.css?v=94686e77">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -81,6 +81,19 @@
       <div class="phone"><img src="01_home.jpg" width="506" height="1100" alt="ホーム画面。今年の医療費の合計と、控除ラインまでの進み具合が表示されている"></div>
     </div>
   </div>
+
+  <!-- 最新のお知らせ（1行）。NEW は出してから14日で自動で消える -->
+  <div class="news-bar">
+    <div class="wrap">
+      <a href="news.html"><span class="news-new" data-date="2026-12-17">NEW</span><time datetime="2026-12-17">12月17日</time><span class="news-title">バージョン1.5を公開しました</span><span class="news-arrow" aria-hidden="true">›</span></a>
+    </div>
+  </div>
+  <script>
+  (() => {
+    const t = document.querySelector(".news-new");
+    if (Date.now() - new Date(t.dataset.date + "T00:00:00+09:00") > 14 * 864e5) t.remove();
+  })();
+  </script>
 
   <!-- お悩み -->
   <section>
